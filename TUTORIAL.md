@@ -73,6 +73,6 @@ Ho infine realizzato i fori per le viti sulla superficie.
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/elementi%20laterali/5.PNG)
 # Modellazione del piano di copertura
 ### Seguendo lo stesso procedimento dell’elemento laterale ho realizzato la copertura dell’armadio.
-# Modellazione della base, della mensola interna e degli elementi sotto la base
+# Modellazione della base, del ripiano interno e degli elementi sotto la base
 ### Questi elementi sono semplici parallelepipedi sui quali sono stati realizzati dei fori per le viti (chamfer, extrude)
 
