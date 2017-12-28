@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/ante/1.PNG)
 ### Ho realizzato i buchi in cui si inserisce la maniglia tramite i comandi chamfer e extrude.
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/ante/2.PNG)
-### Per la realizzazione dei fori dove si va a inserire la cernira dell’armadio ho creato prima i fori per le viti laterali con i comndi chamfer ed extrude poi successivamente ho realizzato la rientranza per il corpo centrale della cerniera. In particolare ho inserito dei loop (swift loop) in modo da ottenere un quadrato nella posizione desiderata poi con il comando inset ho creato un quadrato più piccolo all’ interno e ne ho eliminato la faccia. Ho poi selezionato il bordo e nella barra di controllo superiore loop > loop tools > circle creando così il foro circolare. Ho infine sistemato i loop come nella foto e estruso il tutto. 
+### Per la realizzazione dei fori dove si va a inserire la cernira dell’armadio ho creato prima i fori per le viti laterali con i comandi chamfer ed extrude poi successivamente ho realizzato la rientranza per il corpo centrale della cerniera. In particolare ho inserito dei loop (swift loop) in modo da ottenere un quadrato nella posizione desiderata poi con il comando inset ho creato un quadrato più piccolo all’ interno e ne ho eliminato la faccia. Ho poi selezionato il bordo e nella barra di controllo superiore ho selezionato:loop > loop tools > circle creando così il foro circolare. Ho infine sistemato i loop come nella foto ed estruso il tutto. 
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/ante/3.PNG)
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/ante/4.PNG)
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/ante/6.PNG)
@@ -72,7 +72,7 @@ Ho poi applicato la simmetria e eliminato le facce centrali e gli spicchi superi
 Ho infine realizzato i fori per le viti sulla superficie.
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex2/master/img/tutorial/elementi%20laterali/5.PNG)
 # Modellazione del piano di copertura
-### Seguendo lo stesso procedimento dell’elemento laterale ho realizzato l’elemento superiore dell’armadio.
+### Seguendo lo stesso procedimento dell’elemento laterale ho realizzato la copertura dell’armadio.
 # Modellazione della base, della mensola interna e degli elementi sotto la base
 ### Questi elementi sono semplici parallelepipedi sui quali sono stati realizzati dei fori per le viti (chamfer, extrude)
 
